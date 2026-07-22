@@ -5,13 +5,6 @@ A small, structured Python application for placing **MARKET**, **LIMIT**, and
 scriptable CLI, a guided interactive CLI, a lightweight web UI, structured
 logging, and input/error handling.
 
-> ⚠️ **Testnet only.** This project is hard-configured against
-> `https://testnet.binancefuture.com`. Do not point it at Binance production
-> endpoints without a thorough independent review — it is a learning/demo
-> project, not production trading infrastructure.
-
----
-
 ## Project structure
 
 ```
