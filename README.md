@@ -55,7 +55,7 @@ cd trading_bot
 
 # (recommended) create a virtual environment
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+for Windows use this command :  .venv\Scripts\activate
 
 # install dependencies
 pip install -r requirements.txt
@@ -192,14 +192,3 @@ readable.
   logic fully visible and easy to audit in `bot/client.py`.
 
 ---
-
-## 10. Quick smoke test
-
-Once your `.env` is set up, this confirms everything is wired correctly:
-
-```bash
-python cli.py order --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
-```
-
-Check `logs/trading_bot.log` afterward to see the exact request/response
-that was logged.
